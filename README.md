@@ -14,6 +14,7 @@ I build production backend systems using Python, FastAPI, PostgreSQL and Redis, 
 ## Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohit-gurung-679b20237/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=flat-square&logo=githubpages&logoColor=white)](https://grg-rohit.github.io/rohit-portfolio/)
 [![Website](https://img.shields.io/badge/Website-rohitgrg.com.np-24292e?style=flat-square&logo=googlechrome&logoColor=white)](https://rohitgrg.com.np/)
 
 ## Tech Stack
